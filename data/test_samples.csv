@@ -1,0 +1,21 @@
+text,sentiment,type
+"Məhsul əla keyfiyyətlidir, çox razıyam.",positive,normal
+"Çatdırılma çox gec oldu, bir daha almaram.",negative,normal
+"Qiymət normaldır, nə baha, nə ucuz.",neutral,normal
+"Xidmət əla idi, operator çox mehriban idi.",positive,normal
+"Məhsul xarab gəldi, pulumu qaytarın.",negative,normal
+"Sifariş vaxtında gəldi.",neutral,normal
+"Çatdırılma çox gecikdi, amma məhsul keyfiyyətlidir.",neutral,mixed
+"Qiymətlər çox baha, amma keyfiyyət yaxşıdır.",neutral,mixed
+"Əla, sifarişim cəmi 3 həftəyə gəldi.",negative,sarcasm
+"Çox sürətli xidmət, 2 saat gözlədim.",negative,sarcasm
+"Wow, amazing, the package arrived broken again.",negative,sarcasm
+"Great product, fast delivery, highly recommend.",positive,normal
+"Terrible quality, it broke after one day.",negative,normal
+"The price is okay, nothing special.",neutral,normal
+"Customer support was very helpful.",positive,normal
+"Delivery was late and the staff was rude.",negative,normal
+"Kuryer çox nəzakətli idi, təşəkkür edirəm.",positive,normal
+"Məhsul təsvirdəki kimidir.",neutral,normal
+"Çox pis xidmət, heç kim cavab vermir.",negative,normal
+"Super qiymət, təəccübləndim, çox ucuzdur!",positive,normal
