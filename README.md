@@ -57,3 +57,6 @@ analyzer.py     ton və mövzu analizi
 evaluate.py     test setində accuracy
 data/           test nümunələri və nəticələr
 ```
+## Demo
+![Tək rəy](screenshots/single.png)
+![Toplu analiz](screenshots/batch.png)
